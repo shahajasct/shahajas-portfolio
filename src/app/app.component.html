@@ -1,0 +1,213 @@
+<header class="site-header">
+  <a class="brand" href="#home" (click)="closeMenu()" aria-label="Shahajas home">
+    <span class="brand-mark">S<span>.</span></span>
+    <span class="brand-name">SHAHAJAS CT</span>
+  </a>
+
+  <button class="menu-toggle" type="button" (click)="menuOpen = !menuOpen" [attr.aria-expanded]="menuOpen" aria-label="Toggle navigation">
+    <span></span><span></span>
+  </button>
+
+  <nav class="nav-links" [class.open]="menuOpen">
+    <a href="#about" (click)="closeMenu()">About</a>
+    <a href="#skills" (click)="closeMenu()">Skills</a>
+    <a href="#experience" (click)="closeMenu()">Experience</a>
+    <a href="#projects" (click)="closeMenu()">Projects</a>
+    <a class="nav-contact" href="#contact" (click)="closeMenu()">Let’s talk <span>↗</span></a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero section-wrap" id="home">
+    <div class="hero-copy">
+      <div class="availability"><span class="pulse"></span> OPEN TO OPPORTUNITIES</div>
+      <p class="eyebrow">HELLO, I'M SHAHAJAS</p>
+      <h1>I build digital<br><span>things that work.</span></h1>
+      <p class="hero-description">
+        Full Stack Developer crafting thoughtful web experiences and reliable backend systems with Angular, Node.js and Python.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-dark" href="#projects">Explore my work <span>↗</span></a>
+        <a class="text-link" href="#contact">Get in touch <span>↗</span></a>
+      </div>
+      <div class="hero-meta">
+        <div><span class="meta-number">04<span>+</span></span><span class="meta-label">Years building</span></div>
+        <div><span class="meta-number">03</span><span class="meta-label">Core technologies</span></div>
+        <div><span class="meta-number">∞</span><span class="meta-label">Curiosity to learn</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-label="Abstract developer illustration">
+      <div class="art-orbit orbit-one"></div>
+      <div class="art-orbit orbit-two"></div>
+      <div class="art-card">
+        <div class="art-card-top"><span></span><span></span><span></span><small>developer.ts</small></div>
+        <div class="code-lines">
+          <p><i>01</i> <b>const</b> developer = {{ '{' }}</p>
+          <p><i>02</i> &nbsp;name: <em>'Shahajas'</em>,</p>
+          <p><i>03</i> &nbsp;role: <em>'Full Stack'</em>,</p>
+          <p><i>04</i> &nbsp;frontend: <strong>'Angular'</strong>,</p>
+          <p><i>05</i> &nbsp;backend: <strong>'Node + Python'</strong>,</p>
+          <p><i>06</i> &nbsp;mindset: <em>'Always learning'</em></p>
+          <p><i>07</i> {{ '}' }};</p>
+          <div class="code-cursor"></div>
+        </div>
+        <div class="art-card-bottom"><span class="status-dot"></span> Building something meaningful</div>
+      </div>
+      <div class="floating-chip chip-angular"><span class="chip-symbol">A</span> Angular</div>
+      <div class="floating-chip chip-python"><span class="chip-symbol">Py</span> Python</div>
+      <div class="floating-chip chip-node"><span class="chip-symbol">N</span> Node.js</div>
+      <div class="art-caption">DESIGN MINDED. ENGINEERING FOCUSED.</div>
+    </div>
+    <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+  </section>
+
+  <section class="about section-wrap section-space" id="about">
+    <div class="section-kicker"><span>01</span> / A LITTLE ABOUT ME</div>
+    <div class="about-grid">
+      <h2>Turning complex<br>ideas into <span>simple</span><br>experiences.</h2>
+      <div class="about-copy">
+        <p class="lead">I'm a Full Stack Developer based in Malappuram, India, with 4 years of experience building web applications from the ground up.</p>
+        <p>I enjoy working across the stack — creating clean, responsive interfaces with Angular and building dependable APIs and services with Node.js and Python. I care about performance, maintainable code and the small details that make a product feel right.</p>
+        <a class="underlined-link" href="mailto:shahajasct0026@gmail.com">Let's create something useful <span>↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills-section section-space" id="skills">
+    <div class="section-wrap">
+      <div class="section-kicker"><span>02</span> / WHAT I WORK WITH</div>
+      <div class="section-heading-row">
+        <h2>My toolkit<span>.</span></h2>
+        <p>The tools I use to turn ideas<br>into real-world products.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-icon icon-purple">&lt;/&gt;</div>
+          <h3>Frontend</h3>
+          <p>Building intuitive, responsive interfaces with a focus on usability and detail.</p>
+          <div class="tag-list"><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>Ionic</span><span>HTML & SCSS</span><span>NG-ZORRO</span></div>
+        </article>
+        <article class="skill-card">
+         <div class="skill-icon icon-green">{{ '{ }' }}</div>
+          <h3>Backend</h3>
+          <p>Designing APIs and application logic that are structured, secure and scalable.</p>
+          <div class="tag-list"><span>Node.js</span><span>Express.js</span><span>Python</span><span>Flask</span><span>Django</span><span>REST APIs</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon icon-orange">▤</div>
+          <h3>Data & Infrastructure</h3>
+          <p>Working with data, integrations and deployment tools to keep systems dependable.</p>
+          <div class="tag-list"><span>MySQL</span><span>MongoDB</span><span>PostgreSQL</span><span>AWS</span><span>Docker</span><span>Git</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience section-wrap section-space" id="experience">
+    <div class="section-kicker"><span>03</span> / THE JOURNEY</div>
+    <div class="section-heading-row">
+      <h2>Where I've been<span>.</span></h2>
+      <p>Learning, building and<br>getting better every day.</p>
+    </div>
+    <div class="timeline">
+      <article class="timeline-item">
+        <div class="timeline-date">OCT 2022 — PRESENT</div>
+        <div class="timeline-content">
+          <div class="timeline-title"><h3>Software Developer</h3><span class="current-badge">CURRENT</span></div>
+          <p class="company">Windsonline <span>·</span> Palakkad, India</p>
+          <ul>
+            <li>Develop and maintain full-stack applications using Angular, Node.js and Python (Flask).</li>
+            <li>Integrate third-party services including Facebook Graph API, WhatsApp and Amazon APIs.</li>
+            <li>Build responsive interfaces and deploy applications using Docker and AWS.</li>
+            <li>Collaborate with cross-functional teams using Agile practices and Git.</li>
+          </ul>
+          <div class="tag-list"><span>Angular</span><span>Node.js</span><span>Python</span><span>AWS</span><span>Docker</span></div>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-date">MAY 2022 — SEP 2022</div>
+        <div class="timeline-content">
+          <h3>Angular Engineer Intern</h3>
+          <p class="company">Dockode Solutions <span>·</span> Calicut, India</p>
+          <p class="experience-description">Worked on Padichalo, an e-learning platform for educational institutions featuring courses, mock exams, study materials, video lessons and live exams.</p>
+          <div class="tag-list"><span>Angular</span><span>Frontend</span><span>Web Development</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="projects-section section-space" id="projects">
+    <div class="section-wrap">
+      <div class="section-kicker"><span>04</span> / SELECTED WORK</div>
+      <div class="section-heading-row">
+        <h2>Things I've built<span>.</span></h2>
+        <p>A few products I've helped<br>bring to life.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card project-lytty">
+          <div class="project-visual">
+            <div class="mock-window">
+              <div class="mock-top"><span></span><span></span><span></span><b>lytty / dashboard</b></div>
+              <div class="mock-layout"><div class="mock-sidebar"><i></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-welcome"></div><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div>
+            </div>
+            <span class="project-index">01</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">CRM · WEB & MOBILE</span><h3>Lytty CRM</h3></div>
+            <p>A full-stack CRM platform connecting customer management and communication workflows, with WhatsApp, Facebook and Amazon integrations.</p>
+            <div class="tag-list"><span>Angular</span><span>Node.js</span><span>Python Flask</span><span>MongoDB</span></div>
+          </div>
+        </article>
+        <article class="project-card project-paragon">
+          <div class="project-visual">
+            <div class="loyalty-visual"><div class="loyalty-circle">P<span>+</span></div><div class="loyalty-label">LOYALTY<br>MADE SIMPLE</div><div class="loyalty-points"><small>YOUR POINTS</small><strong>2,450</strong><span>+ 120 this month</span></div></div>
+            <span class="project-index">02</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">LOYALTY · E-COMMERCE</span><h3>Paragon Loyalty</h3></div>
+            <p>A customer-facing application for loyalty points, cart operations and delivery orders, with real-time order tracking and automated notifications.</p>
+            <div class="tag-list"><span>Angular</span><span>Node.js</span><span>Amazon API</span><span>REST API</span></div>
+          </div>
+        </article>
+        <article class="project-card project-padichalo">
+          <div class="project-visual">
+            <div class="learning-visual"><div class="book-shape"><span>p.</span></div><div class="learning-lines"><i></i><i></i><i></i><b>LEARN. PRACTICE. GROW.</b></div></div>
+            <span class="project-index">03</span>
+          </div>
+          <div class="project-info">
+            <div><span class="project-type">EDTECH · E-LEARNING</span><h3>Padichalo</h3></div>
+            <p>An e-learning platform for courses, mock exams, video lessons, question banks, live exams, discussion panels and offline access.</p>
+            <div class="tag-list"><span>Angular</span><span>Education</span><span>Web App</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="project-note">Selected projects from my professional experience. Some products and interfaces are represented with conceptual visuals.</p>
+    </div>
+  </section>
+
+  <section class="contact section-wrap section-space" id="contact">
+    <div class="section-kicker"><span>05</span> / LET'S CONNECT</div>
+    <div class="contact-panel">
+      <div class="contact-copy">
+        <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+        <h2>Let's make<br>it <span>happen.</span></h2>
+        <p>I'm always interested in good people, interesting problems and meaningful work. Have an opportunity or an idea? Let's talk.</p>
+        <a class="button button-light" href="mailto:shahajasct0026@gmail.com">Say hello <span>↗</span></a>
+      </div>
+      <div class="contact-details">
+        <div><span>EMAIL</span><a href="mailto:shahajasct0026@gmail.com">shahajasct0026@gmail.com ↗</a></div>
+        <div><span>PHONE</span><a href="tel:+919846905700">+91 98469 05700 ↗</a></div>
+        <div><span>LOCATION</span><p>Malappuram, Kerala, India</p></div>
+        <div><span>PROFILES</span><p class="profile-hint">Add your GitHub and LinkedIn URLs here.</p></div>
+      </div>
+      <div class="contact-decoration">S<span>.</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer section-wrap">
+  <a class="brand" href="#home"><span class="brand-mark">S<span>.</span></span><span class="brand-name">SHAHAJAS CT</span></a>
+  <p>Designed &amp; built with care · {{ currentYear }}</p>
+  <a href="#home" class="back-top">BACK TO TOP ↑</a>
+</footer>
